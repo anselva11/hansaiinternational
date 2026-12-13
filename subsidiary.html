@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subsidiary Overview | HANSAI INTERNATIONAL GROUP</title>
+  <meta name="description" content="Detailed corporate overview of HANSAI INTERNATIONAL GROUP operating subsidiaries." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-white text-[#080B10]">
+  <div id="header-mount"></div>
+
+  <main class="pt-20">
+    <!-- Subsidiary Switcher Bar -->
+    <div class="border-b border-slate-200 bg-[#F3F5F8]">
+      <div class="container-corporate py-3 flex items-center gap-2 overflow-x-auto" id="subsidiary-tabs" aria-label="Select Subsidiary"></div>
+    </div>
+
+    <div id="subsidiary-detail-mount"></div>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { SUBSIDIARIES } from './js/data.js';
+    import { initLayout, getLang } from './js/layout.js';
+    import { initMotion } from './js/motion-engine.js';
+
+    initLayout({ activePage: 'businesses', heroMode: false });
+
+    function getSelectedCompany() {
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('company');
+      return SUBSIDIARIES.find((s) => s.slug === slug) || SUBSIDIARIES[0];
+    }
+
+    function render() {
+      const lang = getLang();
+      const sub = getSelectedCompany();
+      document.title = `${sub.name} | HANSAI INTERNATIONAL GROUP`;
+
+      const tabsEl = document.getElementById('subsidiary-tabs');
+      tabsEl.innerHTML = SUBSIDIARIES.map((item) => {
+        const active = item.slug === sub.slug;
+        return `
+          <a href="subsidiary.html?company=${item.slug}"
+            class="shrink-0 rounded px-3.5 py-2 text-xs font-semibold transition-colors ${
+              active
+                ? 'bg-[#0B2342] text-white'
+                : 'bg-white text-slate-600 border border-slate-200 hover:border-[#155AA8] hover:text-[#155AA8]'
+            }">
+            <span class="mr-1 text-[#2489D8]">${item.code}</span> ${item.shortName}
+          </a>
+        `;
+      }).join('');
+
+      const mount = document.getElementById('subsidiary-detail-mount');
+      mount.innerHTML = `
+        <section class="relative overflow-hidden bg-[#0B2342] py-20 lg:py-28 text-white">
+          <div class="absolute inset-0">
+            <img src="${sub.image}" alt="${sub.name}" class="h-full w-full object-cover opacity-35" />
+            <div class="absolute inset-0 bg-gradient-to-r from-[#080B10]/95 via-[#0B2342]/85 to-[#0B2342]/65"></div>
+          </div>
+          <div class="container-corporate relative z-10 max-w-4xl">
+            <div class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]">
+              <span>Subsidiary ${sub.code}</span>
+              <span>·</span>
+              <span>${sub.industry[lang]}</span>
+            </div>
+            <h1 class="mt-4 font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+              ${sub.name}
+            </h1>
+            <p class="mt-6 text-base leading-relaxed text-slate-200 sm:text-lg max-w-3xl">
+              ${sub.description[lang]}
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="${sub.url}" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded bg-[#155AA8] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#2489D8]">
+                ${lang === 'id' ? sub.ctaId : sub.cta} ↗
+              </a>
+              <a href="contact.html"
+                class="inline-flex items-center gap-2 rounded border border-white/30 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
+                ${lang === 'id' ? 'Pertanyaan Bisnis Grup' : 'Group Business Inquiry'}
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16 lg:py-24 bg-white">
+          <div class="container-corporate">
+            <div class="grid grid-cols-1 gap-12 lg:grid-cols-12">
+              <div class="lg:col-span-7 space-y-10">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#155AA8]">
+                    ${lang === 'id' ? 'Posisi Perusahaan' : 'Corporate Positioning'}
+                  </span>
+                  <p class="mt-3 text-lg font-medium leading-relaxed text-[#0B2342]">
+                    ${sub.positioning[lang]}
+                  </p>
+                </div>
+
+                <div>
+                  <h2 class="font-display text-2xl font-bold text-[#0B2342] mb-5">${sub.divisionsLabel[lang]}</h2>
+                  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                    ${sub.divisions[lang]
+                      .map(
+                        (div, i) => `
+                        <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-[#F3F5F8] p-4">
+                          <span class="text-xs font-bold text-[#155AA8] mt-0.5">0${i + 1}</span>
+                          <span class="text-sm font-semibold text-[#0B2342]">${div}</span>
+                        </div>
+                      `
+                      )
+                      .join('')}
+                  </div>
+                </div>
+
+                ${
+                  sub.extraItems
+                    ? `
+                    <div>
+                      <h2 class="font-display text-2xl font-bold text-[#0B2342] mb-5">${sub.extraLabel[lang]}</h2>
+                      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                        ${sub.extraItems[lang]
+                          .map(
+                            (item) => `
+                            <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white p-4">
+                              <span class="h-2 w-2 rounded-full bg-[#2489D8] shrink-0"></span>
+                              <span class="text-sm font-medium text-slate-700">${item}</span>
+                            </div>
+                          `
+                          )
+                          .join('')}
+                      </div>
+                    </div>
+                  `
+                    : ''
+                }
+              </div>
+
+              <aside class="lg:col-span-5 space-y-6">
+                <div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+                  <img src="${sub.image}" alt="${sub.name}" class="aspect-[16/10] w-full object-cover" />
+                  <div class="p-6 space-y-4">
+                    <div class="flex items-center gap-2.5">
+                      <img src="assets/brand/globe-emblem.png" alt="" class="h-6 w-6 object-contain" />
+                      <span class="text-sm font-bold text-[#0B2342]">${sub.name}</span>
+                    </div>
+                    <p class="text-xs leading-relaxed text-slate-600">
+                      ${lang === 'id'
+                        ? 'Entitas operasi di bawah naungan grup induk HANSAI INTERNATIONAL GROUP.'
+                        : 'Operating company within the HANSAI INTERNATIONAL GROUP diversified portfolio.'}
+                    </p>
+                    <a href="${sub.url}" target="_blank" rel="noopener noreferrer"
+                      class="block w-full rounded bg-[#0B2342] py-3 text-center text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#155AA8]">
+                      ${lang === 'id' ? sub.ctaId : sub.cta} ↗
+                    </a>
+                  </div>
+                </div>
+
+                <div class="rounded-xl border border-slate-200 bg-[#F3F5F8] p-6">
+                  <h3 class="text-xs font-bold uppercase tracking-[0.14em] text-[#0B2342] mb-3">
+                    ${lang === 'id' ? 'Entitas Grup Lainnya' : 'Other Group Entities'}
+                  </h3>
+                  <ul class="space-y-2 text-sm">
+                    ${SUBSIDIARIES.filter((x) => x.slug !== sub.slug)
+                      .map(
+                        (x) => `
+                        <li>
+                          <a href="subsidiary.html?company=${x.slug}" class="flex items-center justify-between text-slate-700 hover:text-[#155AA8]">
+                            <span>${x.name}</span>
+                            <span class="text-xs">→</span>
+                          </a>
+                        </li>
+                      `
+                      )
+                      .join('')}
+                  </ul>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    render();
+    window.addEventListener('hansai:langchange', render);
+    initMotion();
+  </script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HANSAI INTERNATIONAL GROUP | Building Industries. Connecting Opportunities.</title>
+  <meta name="description" content="HANSAI INTERNATIONAL GROUP is an Indonesian diversified business holding company overseeing five operating entities across marine engineering, mining resources, shipping, ocean industries, and logistics." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-white text-[#080B10]">
+  <div id="header-mount"></div>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="relative min-h-screen flex items-center overflow-hidden bg-[#080B10] text-white" data-parallax-wrapper>
+      <div class="absolute inset-0 overflow-hidden">
+        <img src="assets/images/hero-maritime.webp" alt="Commercial container terminal, shipyard drydock, and logistics port operations"
+          data-motion="hero-bg"
+          class="h-full w-full object-cover object-center opacity-100" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#080B10]/92 via-[#0B2342]/78 to-[#080B10]/55"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#080B10] via-transparent to-[#080B10]/45"></div>
+      </div>
+
+      <div class="container-corporate relative z-10 pt-28 pb-24 lg:pt-36 lg:pb-28">
+        <div class="max-w-4xl" data-motion="hero">
+          <div data-hero-item class="inline-flex items-center gap-3 border-l-2 border-[#2489D8] pl-4 mb-6">
+            <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-[#2489D8]" data-i18n="hero.eyebrow">
+              INDONESIAN DIVERSIFIED INDUSTRIAL HOLDING GROUP
+            </span>
+          </div>
+
+          <h1 data-hero-item class="font-display text-4xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-[68px] lg:leading-[1.04]">
+            <span class="block" data-i18n="hero.title1">BUILDING INDUSTRIES.</span>
+            <span class="block text-slate-200 mt-1" data-i18n="hero.title2">CONNECTING OPPORTUNITIES.</span>
+          </h1>
+
+          <p data-hero-item class="mt-7 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+            <span data-i18n="hero.subtitle">
+              HANSAI INTERNATIONAL GROUP is an Indonesian diversified business group connecting maritime industries, natural resources, shipping, engineering, and integrated logistics through a portfolio of specialized operating companies.
+            </span>
+          </p>
+
+          <div data-hero-item class="mt-10 flex flex-wrap items-center gap-4">
+            <a href="#about-group"
+              class="inline-flex items-center gap-2.5 rounded bg-[#155AA8] px-7 py-3.5 text-sm font-semibold tracking-wide text-white transition-colors hover:bg-[#2489D8]">
+              <span data-i18n="hero.cta1">Discover HANSAI</span>
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+              </svg>
+            </a>
+            <a href="#our-businesses"
+              class="inline-flex items-center gap-2.5 rounded border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-semibold tracking-wide text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white/15">
+              <span data-i18n="hero.cta2">Explore Our Businesses</span>
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#portfolio-strip" data-motion="scroll-hint"
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-300 hover:text-white">
+        <span data-i18n="hero.scroll">Scroll to explore</span>
+        <span class="h-6 w-px bg-gradient-to-b from-[#2489D8] to-transparent"></span>
+      </a>
+    </section>
+
+    <!-- 2. CORPORATE BUSINESS PORTFOLIO STRIP -->
+    <section id="portfolio-strip" class="border-b border-slate-200 bg-[#F3F5F8]">
+      <div class="container-corporate py-10">
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5" data-motion="stagger">
+          <a href="subsidiary.html?company=marine-engineering" data-motion-item class="group border-l-2 border-[#155AA8] pl-4 transition-colors hover:border-[#2489D8]">
+            <span class="text-[10px] font-bold tracking-[0.16em] text-[#155AA8]">01</span>
+            <h2 class="mt-1 text-sm font-bold text-[#0B2342] group-hover:text-[#155AA8]">Marine Engineering &amp; Equipment Distribution</h2>
+          </a>
+          <a href="subsidiary.html?company=mining-resources" data-motion-item class="group border-l-2 border-[#155AA8] pl-4 transition-colors hover:border-[#2489D8]">
+            <span class="text-[10px] font-bold tracking-[0.16em] text-[#155AA8]">02</span>
+            <h2 class="mt-1 text-sm font-bold text-[#0B2342] group-hover:text-[#155AA8]">Mining Resources &amp; Commodity Trading</h2>
+          </a>
+          <a href="subsidiary.html?company=shipping-line" data-motion-item class="group border-l-2 border-[#155AA8] pl-4 transition-colors hover:border-[#2489D8]">
+            <span class="text-[10px] font-bold tracking-[0.16em] text-[#155AA8]">03</span>
+            <h2 class="mt-1 text-sm font-bold text-[#0B2342] group-hover:text-[#155AA8]">Shipping &amp; Maritime Transportation</h2>
+          </a>
+          <a href="subsidiary.html?company=ocean-industries" data-motion-item class="group border-l-2 border-[#155AA8] pl-4 transition-colors hover:border-[#2489D8]">
+            <span class="text-[10px] font-bold tracking-[0.16em] text-[#155AA8]">04</span>
+            <h2 class="mt-1 text-sm font-bold text-[#0B2342] group-hover:text-[#155AA8]">Ocean Industries &amp; Shipbuilding</h2>
+          </a>
+          <a href="subsidiary.html?company=logistics-trucking" data-motion-item class="group border-l-2 border-[#155AA8] pl-4 transition-colors hover:border-[#2489D8]">
+            <span class="text-[10px] font-bold tracking-[0.16em] text-[#155AA8]">05</span>
+            <h2 class="mt-1 text-sm font-bold text-[#0B2342] group-hover:text-[#155AA8]">Logistics, Warehousing &amp; Trucking</h2>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT HANSAI INTERNATIONAL GROUP -->
+    <section id="about-group" class="py-20 lg:py-28 bg-white bg-corporate-grid">
+      <div class="container-corporate">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 items-start">
+          <!-- Left Editorial Statement -->
+          <div class="lg:col-span-6 space-y-6" data-motion="reveal">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]" data-i18n="about.kicker">
+              ABOUT HANSAI INTERNATIONAL GROUP
+            </p>
+            <h2 class="font-display text-3xl font-bold tracking-tight text-[#0B2342] sm:text-4xl lg:text-[42px] lg:leading-[1.12]" data-i18n="about.title">
+              Connecting Industries Through Strategic Businesses.
+            </h2>
+            <p class="text-base leading-relaxed text-slate-700" data-i18n="about.lead">
+              HANSAI INTERNATIONAL GROUP is a diversified Indonesian business group with interests across maritime, natural resources, marine engineering, shipping, and logistics.
+            </p>
+            <p class="text-sm leading-relaxed text-slate-600" data-i18n="about.p2">
+              Through its portfolio of specialized companies, the Group participates in industrial and commercial activities that support transportation, maritime infrastructure, resource development, and supply chain operations.
+            </p>
+            <p class="text-sm leading-relaxed text-slate-600" data-i18n="about.p3">
+              Our approach emphasizes strategic partnerships, operational development, responsible business practices, and long-term value creation.
+            </p>
+
+            <div class="pt-4 flex flex-wrap gap-4">
+              <a href="about.html" class="inline-flex items-center gap-2 rounded bg-[#0B2342] px-6 py-3 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#155AA8]">
+                Corporate Overview →
+              </a>
+              <a href="governance.html" class="inline-flex items-center gap-2 rounded border border-slate-300 bg-white px-6 py-3 text-xs font-semibold uppercase tracking-wider text-[#0B2342] transition-colors hover:border-[#155AA8] hover:text-[#155AA8]">
+                Corporate Governance
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Visual & 4 Pillars -->
+          <div class="lg:col-span-6 space-y-6" data-motion="reveal">
+            <div class="relative aspect-[16/10] overflow-hidden rounded-lg bg-[#0B2342] shadow-lg" data-parallax-wrapper>
+              <img src="assets/images/corporate-hq.webp" alt="Modern glass corporate headquarters architecture at twilight"
+                data-motion="parallax"
+                class="h-full w-full object-cover scale-105" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#080B10]/70 via-transparent to-transparent"></div>
+              <div class="absolute bottom-5 left-6 right-6 flex items-end justify-between text-white">
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#2489D8]">Headquarters</p>
+                  <p class="text-sm font-semibold">Indonesia · Holding Company</p>
+                </div>
+                <span class="text-xs text-slate-300">Five Operating Entities</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="rounded-lg border border-slate-200 bg-white p-6">
+                <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#155AA8]">Our Vision</span>
+                <p class="mt-2.5 text-sm font-medium leading-relaxed text-[#0B2342]">
+                  “To build a respected and sustainable Indonesian business group with expanding opportunities across international industries.”
+                </p>
+              </div>
+              <div class="rounded-lg border border-slate-200 bg-white p-6">
+                <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#155AA8]">Our Mission</span>
+                <p class="mt-2.5 text-sm font-medium leading-relaxed text-[#0B2342]">
+                  “To develop specialized businesses, strengthen strategic partnerships, and deliver dependable industrial and commercial solutions.”
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Our Values Band -->
+        <div class="mt-16 rounded-xl border border-slate-200 bg-white p-8 lg:p-10 shadow-sm" data-motion="reveal">
+          <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between border-b border-slate-100 pb-6">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#155AA8]">Corporate Foundation</span>
+              <h3 class="mt-1 font-display text-2xl font-bold text-[#0B2342]">Our Core Values</h3>
+            </div>
+            <p class="text-xs text-slate-500 max-w-md">Guiding principles across HANSAI INTERNATIONAL GROUP and its operating entities.</p>
+          </div>
+          <div class="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6" data-motion="stagger">
+            <div data-motion-item class="border-t-2 border-[#0B2342] pt-3">
+              <span class="text-[10px] font-bold text-[#155AA8]">01</span>
+              <p class="mt-1 text-sm font-bold text-[#0B2342]">Integrity</p>
+            </div>
+            <div data-motion-item class="border-t-2 border-[#0B2342] pt-3">
+              <span class="text-[10px] font-bold text-[#155AA8]">02</span>
+              <p class="mt-1 text-sm font-bold text-[#0B2342]">Professionalism</p>
+            </div>
+            <div data-motion-item class="border-t-2 border-[#0B2342] pt-3">
+              <span class="text-[10px] font-bold text-[#155AA8]">03</span>
+              <p class="mt-1 text-sm font-bold text-[#0B2342]">Reliability</p>
+            </div>
+            <div data-motion-item class="border-t-2 border-[#0B2342] pt-3">
+              <span class="text-[10px] font-bold text-[#155AA8]">04</span>
+              <p class="mt-1 text-sm font-bold text-[#0B2342]">Collaboration</p>
+            </div>
+            <div data-motion-item class="border-t-2 border-[#0B2342] pt-3">
+              <span class="text-[10px] font-bold text-[#155AA8]">05</span>
+              <p class="mt-1 text-sm font-bold text-[#0B2342]">Sustainable Growth</p>
+            </div>
+            <div data-motion-item class="border-t-2 border-[#0B2342] pt-3">
+              <span class="text-[10px] font-bold text-[#155AA8]">06</span>
+              <p class="mt-1 text-sm font-bold text-[#0B2342]">Operational Excellence</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR BUSINESSES — FIVE SUBSIDIARIES -->
+    <section id="our-businesses" class="py-20 lg:py-28 bg-[#F3F5F8] border-y border-slate-200">
+      <div class="container-corporate">
+        <div class="max-w-3xl mb-14" data-motion="reveal">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]" data-i18n="businesses.kicker">GROUP OPERATING ENTITIES</p>
+          <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-[#0B2342] sm:text-4xl lg:text-[42px]" data-i18n="businesses.title">
+            Five Specialized Subsidiaries.
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-600" data-i18n="businesses.subtitle">
+            Each HANSAI subsidiary operates with dedicated leadership, focused industry expertise, and independent commercial websites while aligned under the HANSAI INTERNATIONAL GROUP holding framework.
+          </p>
+        </div>
+
+        <div id="home-subsidiaries-grid" class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3" data-motion="stagger"></div>
+      </div>
+    </section>
+
+    <!-- 5. OUR GROUP ADVANTAGE (INTERACTIVE ECOSYSTEM) -->
+    <section class="py-20 lg:py-28 bg-[#0B2342] text-white bg-corporate-grid-dark">
+      <div class="container-corporate">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between mb-14" data-motion="reveal">
+          <div class="max-w-3xl">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]" data-i18n="advantage.kicker">OUR GROUP ADVANTAGE</p>
+            <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-[42px]" data-i18n="advantage.title">
+              One Group. Multiple Industries. Shared Opportunities.
+            </h2>
+          </div>
+          <a href="group-advantage.html" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#2489D8] hover:text-white shrink-0">
+            Explore Full Group Structure →
+          </a>
+        </div>
+
+        <div id="home-ecosystem-diagram" data-motion="reveal"></div>
+
+        <p class="mt-10 rounded-lg border border-white/10 bg-white/5 px-5 py-4 text-xs leading-relaxed text-slate-300" data-i18n="advantage.disclaimer">
+          Note: Each subsidiary operates as a specialized business entity. The diagram illustrates complementary industry capabilities across the Group rather than shared assets, unified contracts, or combined operational infrastructure.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. INDUSTRIES WE SERVE -->
+    <section class="py-20 lg:py-28 bg-white">
+      <div class="container-corporate">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-14" data-motion="reveal">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]" data-i18n="industries.kicker">INDUSTRIES WE SERVE</p>
+            <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-[#0B2342] sm:text-4xl" data-i18n="industries.title">
+              Core Industrial Sectors.
+            </h2>
+          </div>
+          <a href="industries.html" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#155AA8] hover:text-[#0B2342]">
+            View All Seven Industries →
+          </a>
+        </div>
+
+        <div id="home-industries-grid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" data-motion="stagger"></div>
+      </div>
+    </section>
+
+    <!-- 7. CORPORATE RESPONSIBILITY & SUSTAINABILITY BANNER -->
+    <section class="py-20 lg:py-24 bg-[#F3F5F8] border-t border-slate-200">
+      <div class="container-corporate">
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6 overflow-hidden rounded-xl bg-[#0B2342] shadow-lg" data-motion="reveal" data-parallax-wrapper>
+            <img src="assets/images/responsibility-safety.webp" alt="Marine and port infrastructure engineers inspecting terminal operations"
+              data-motion="parallax"
+              class="aspect-[16/10] w-full object-cover scale-105" loading="lazy" />
+          </div>
+          <div class="lg:col-span-6 space-y-6" data-motion="reveal">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]" data-i18n="responsibility.kicker">
+              CORPORATE RESPONSIBILITY &amp; SUSTAINABILITY
+            </p>
+            <h2 class="font-display text-3xl font-bold tracking-tight text-[#0B2342] sm:text-4xl" data-i18n="responsibility.title">
+              Responsible Business. Sustainable Development.
+            </h2>
+            <p class="text-base leading-relaxed text-slate-600" data-i18n="responsibility.lead">
+              HANSAI INTERNATIONAL GROUP recognizes the importance of responsible business practices, workplace safety, environmental awareness, and long-term stakeholder relationships.
+            </p>
+            <div class="grid grid-cols-1 gap-3 sm:grid-cols-3 pt-2">
+              <div class="rounded border border-slate-200 bg-white p-4">
+                <p class="text-xs font-bold text-[#0B2342]">Health, Safety &amp; Operational Standards</p>
+              </div>
+              <div class="rounded border border-slate-200 bg-white p-4">
+                <p class="text-xs font-bold text-[#0B2342]">Environmental Responsibility</p>
+              </div>
+              <div class="rounded border border-slate-200 bg-white p-4">
+                <p class="text-xs font-bold text-[#0B2342]">Community &amp; Business Partnerships</p>
+              </div>
+            </div>
+            <div class="pt-2">
+              <a href="responsibility.html" class="inline-flex items-center gap-2 rounded bg-[#0B2342] px-6 py-3 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#155AA8]">
+                Our Commitment →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CLOSING PARTNER & CONTACT CTA -->
+    <section class="relative overflow-hidden bg-[#080B10] py-20 lg:py-24 text-white">
+      <div class="container-corporate relative z-10 flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between" data-motion="reveal">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]">PARTNERSHIPS &amp; INQUIRIES</p>
+          <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            Let’s Build Opportunities Together.
+          </h2>
+          <p class="mt-4 text-sm leading-relaxed text-slate-300">
+            Connect with HANSAI INTERNATIONAL GROUP for strategic business partnerships, institutional inquiries, supplier collaboration, or direct introductions to our operating subsidiaries.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-4 shrink-0">
+          <a href="contact.html" class="inline-flex items-center gap-2 rounded bg-[#155AA8] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#2489D8]">
+            Contact HANSAI Group →
+          </a>
+          <a href="careers.html" class="inline-flex items-center gap-2 rounded border border-white/25 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
+            Careers
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initLayout } from './js/layout.js';
+    import { renderSubsidiaryCards, renderIndustryCards } from './js/cards.js';
+    import { renderEcosystemDiagram } from './js/diagram.js';
+    import { initMotion } from './js/motion-engine.js';
+
+    initLayout({ activePage: 'home', heroMode: true });
+    renderSubsidiaryCards('home-subsidiaries-grid');
+    renderIndustryCards('home-industries-grid', true);
+    renderEcosystemDiagram('home-ecosystem-diagram');
+    initMotion();
+  </script>
+</body>
+</html>

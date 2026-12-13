@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industries We Serve | HANSAI INTERNATIONAL GROUP</title>
+  <meta name="description" content="Explore the seven strategic industrial sectors served by HANSAI INTERNATIONAL GROUP and its operating subsidiaries." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-white text-[#080B10]">
+  <div id="header-mount"></div>
+
+  <main class="pt-20">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-[#0B2342] py-20 lg:py-24 text-white">
+      <div class="absolute inset-0">
+        <img src="assets/images/shipping-line.webp" alt="Maritime shipping and industrial port infrastructure" class="h-full w-full object-cover opacity-30" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#080B10]/95 via-[#0B2342]/85 to-[#0B2342]/70"></div>
+      </div>
+      <div class="container-corporate relative z-10 max-w-4xl" data-motion="hero">
+        <p data-hero-item class="text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]" data-i18n="industries.kicker">INDUSTRIES WE SERVE</p>
+        <h1 data-hero-item class="mt-4 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
+          Seven Core Industrial Sectors Supporting Global Supply Chains.
+        </h1>
+        <p data-hero-item class="mt-5 text-base leading-relaxed text-slate-200 max-w-2xl">
+          Through our five specialized operating companies, HANSAI INTERNATIONAL GROUP participates across maritime transportation, natural resources, energy, marine engineering, logistics, infrastructure, and manufacturing.
+        </p>
+      </div>
+    </section>
+
+    <!-- Full-Width Editorial Showcase of the 7 Industries -->
+    <section class="py-20 bg-[#F3F5F8]">
+      <div class="container-corporate">
+        <div id="industries-page-grid" class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3" data-motion="stagger"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initLayout } from './js/layout.js';
+    import { renderIndustryCards } from './js/cards.js';
+    import { initMotion } from './js/motion-engine.js';
+    initLayout({ activePage: 'industries', heroMode: false });
+    renderIndustryCards('industries-page-grid', false);
+    initMotion();
+  </script>
+</body>
+</html>

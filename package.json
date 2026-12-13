@@ -1,0 +1,20 @@
+{
+  "name": "hansai-holding",
+  "version": "1.0.0",
+  "description": "HANSAI INTERNATIONAL GROUP — Corporate Holding Company Website",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --watch",
+    "build:motion": "esbuild --bundle --format=esm --minify --outfile=js/vendor/framer-motion.js node_modules/motion/dist/es/index.mjs",
+    "build": "npm run build:motion && npm run build:css",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "esbuild": "^0.25.0",
+    "motion": "^12.0.0",
+    "nodemailer": "^6.10.0",
+    "sharp": "^0.33.0",
+    "tailwindcss": "^4.0.0"
+  }
+}

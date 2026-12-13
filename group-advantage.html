@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Group Advantage | HANSAI INTERNATIONAL GROUP</title>
+  <meta name="description" content="One Group. Multiple Industries. Shared Opportunities. Discover the complementary business ecosystem of HANSAI INTERNATIONAL GROUP." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-white text-[#080B10]">
+  <div id="header-mount"></div>
+
+  <main class="pt-20">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-[#0B2342] py-20 lg:py-24 text-white">
+      <div class="container-corporate max-w-4xl" data-motion="hero">
+        <p data-hero-item class="text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]" data-i18n="advantage.kicker">OUR GROUP ADVANTAGE</p>
+        <h1 data-hero-item class="mt-4 font-display text-4xl font-extrabold tracking-tight sm:text-5xl" data-i18n="advantage.title">
+          One Group. Multiple Industries. Shared Opportunities.
+        </h1>
+        <p data-hero-item class="mt-5 text-base leading-relaxed text-slate-200 max-w-2xl">
+          HANSAI INTERNATIONAL GROUP brings together five independent operating companies whose distinct capabilities align across adjacent maritime, natural resource, engineering, and inland logistics value chains.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Ecosystem Section -->
+    <section class="py-20 bg-[#080B10] text-white bg-corporate-grid-dark">
+      <div class="container-corporate">
+        <div id="advantage-diagram-mount" data-motion="reveal"></div>
+
+        <div class="mt-10 rounded-lg border border-white/15 bg-white/5 p-6 text-xs leading-relaxed text-slate-300" data-i18n="advantage.disclaimer">
+          Note: Each subsidiary operates as a specialized business entity. The diagram illustrates complementary industry capabilities across the Group rather than shared assets, unified contracts, or combined operational infrastructure.
+        </div>
+      </div>
+    </section>
+
+    <!-- Complementary Value Chain Breakdown -->
+    <section class="py-20 bg-white">
+      <div class="container-corporate">
+        <div class="max-w-2xl mb-12" data-motion="reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#155AA8]">Complementary Capabilities</span>
+          <h2 class="mt-2 font-display text-3xl font-bold text-[#0B2342]">How Our Five Businesses Complement One Another</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-5" data-motion="stagger">
+          <div data-motion-item class="rounded-lg border border-slate-200 bg-[#F3F5F8] p-6">
+            <span class="text-xs font-bold text-[#155AA8]">02</span>
+            <h3 class="mt-2 font-display text-base font-bold text-[#0B2342]">HANSAI MINING RESOURCES</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600">Connects natural resources and commodity opportunities across thermal coal, metallurgical coal, nickel, iron ore, and energy brokerage.</p>
+          </div>
+          <div data-motion-item class="rounded-lg border border-slate-200 bg-[#F3F5F8] p-6">
+            <span class="text-xs font-bold text-[#155AA8]">03</span>
+            <h3 class="mt-2 font-display text-base font-bold text-[#0B2342]">HANSAI SHIPPING LINE</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600">Supports maritime transportation, ocean freight, container shipping, freight forwarding, and customs clearance.</p>
+          </div>
+          <div data-motion-item class="rounded-lg border border-slate-200 bg-[#F3F5F8] p-6">
+            <span class="text-xs font-bold text-[#155AA8]">05</span>
+            <h3 class="mt-2 font-display text-base font-bold text-[#0B2342]">HANSAI LOGISTICS &amp; TRUCKING</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600">Supports cargo distribution, heavy trucking, and industrial/port warehousing across Greater Jakarta, Cikarang, and Tanjung Priok.</p>
+          </div>
+          <div data-motion-item class="rounded-lg border border-slate-200 bg-[#F3F5F8] p-6">
+            <span class="text-xs font-bold text-[#155AA8]">01</span>
+            <h3 class="mt-2 font-display text-base font-bold text-[#0B2342]">HANSAI MARINE ENGINEERING</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600">Provides authorized marine engine distribution, genuine spare parts, and technical inspection &amp; maintenance solutions.</p>
+          </div>
+          <div data-motion-item class="rounded-lg border border-slate-200 bg-[#F3F5F8] p-6">
+            <span class="text-xs font-bold text-[#155AA8]">04</span>
+            <h3 class="mt-2 font-display text-base font-bold text-[#0B2342]">HANSAI OCEAN INDUSTRIES</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600">Supports shipbuilding, ship repair, offshore engineering, steel fabrication, and marine port infrastructure development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initLayout } from './js/layout.js';
+    import { renderEcosystemDiagram } from './js/diagram.js';
+    import { initMotion } from './js/motion-engine.js';
+    initLayout({ activePage: 'businesses', heroMode: false });
+    renderEcosystemDiagram('advantage-diagram-mount');
+    initMotion();
+  </script>
+</body>
+</html>

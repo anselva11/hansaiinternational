@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #080B10;
+  --color-navy-900: #0B2342;
+  --color-navy-800: #113058;
+  --color-blue-700: #155AA8;
+  --color-blue-500: #2489D8;
+  --color-surface: #F3F5F8;
+  --color-ink: #080B10;
+
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #FFFFFF;
+    color: #080B10;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: #155AA8;
+    color: #FFFFFF;
+  }
+}
+
+/* Custom corporate utilities */
+.container-corporate {
+  width: 100%;
+  max-width: 1360px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .container-corporate {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* Subtle corporate grid background accent */
+.bg-corporate-grid {
+  background-image:
+    linear-gradient(to right, rgba(11, 35, 66, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 35, 66, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-corporate-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Header scroll states */
+.site-header {
+  transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-header.is-transparent {
+  background-color: rgba(8, 11, 16, 0.28);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.site-header.is-solid {
+  background-color: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(11, 35, 66, 0.1);
+  box-shadow: 0 4px 24px -8px rgba(8, 11, 16, 0.08);
+}
+
+/* Mega / Dropdown panel */
+.nav-dropdown-panel {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0.24s;
+}
+
+.nav-dropdown:hover .nav-dropdown-panel,
+.nav-dropdown:focus-within .nav-dropdown-panel,
+.nav-dropdown.is-open .nav-dropdown-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Image hover zoom restraint */
+.corporate-img-zoom {
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .corporate-img-zoom {
+  transform: scale(1.04);
+}
+
+/* Page transition curtain */
+.page-transition-curtain {
+  pointer-events: none;
+}
+
+/* Accessible focus ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #2489D8;
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Business Inquiries | HANSAI INTERNATIONAL GROUP</title>
+  <meta name="description" content="Contact HANSAI INTERNATIONAL GROUP for corporate partnerships, investments, supplier relations, and subsidiary inquiries." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-white text-[#080B10]">
+  <div id="header-mount"></div>
+
+  <main class="pt-20">
+    <!-- Hero -->
+    <section class="bg-[#0B2342] py-20 text-white">
+      <div class="container-corporate max-w-4xl" data-motion="hero">
+        <p data-hero-item class="text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]">CONTACT &amp; BUSINESS INQUIRIES</p>
+        <h1 data-hero-item class="mt-4 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
+          Let’s Build Opportunities Together.
+        </h1>
+        <p data-hero-item class="mt-5 text-base leading-relaxed text-slate-200 max-w-2xl">
+          Reach HANSAI INTERNATIONAL GROUP for holding-level corporate correspondence, strategic partnerships, supplier inquiries, or institutional information.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-[#F3F5F8]">
+      <div class="container-corporate">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12">
+          <!-- Contact Information & Subsidiary Websites -->
+          <aside class="lg:col-span-5 space-y-8" data-motion="reveal">
+            <div class="rounded-xl border border-slate-200 bg-white p-8 space-y-6">
+              <div>
+                <img src="assets/brand/logo-horizontal-dark.png" alt="HANSAI INTERNATIONAL GROUP" class="h-10 w-auto object-contain mb-4" />
+                <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#155AA8]">Indonesia</p>
+              </div>
+
+              <div class="space-y-4 border-t border-slate-100 pt-5 text-sm">
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Corporate Email</p>
+                  <p class="mt-1 font-semibold text-[#0B2342]">[Insert Official Email]</p>
+                </div>
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Telephone</p>
+                  <p class="mt-1 font-semibold text-[#0B2342]">[Insert Official Telephone]</p>
+                </div>
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Headquarters</p>
+                  <p class="mt-1 font-semibold text-[#0B2342]">[Insert Verified Address], Indonesia</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Links to all 5 subsidiaries -->
+            <div class="rounded-xl border border-slate-200 bg-white p-8">
+              <h2 class="text-xs font-bold uppercase tracking-[0.14em] text-[#0B2342] mb-4">Direct Subsidiary Websites</h2>
+              <ul id="contact-subsidiary-links" class="space-y-3 text-sm"></ul>
+            </div>
+          </aside>
+
+          <!-- Business Inquiry Form -->
+          <div class="lg:col-span-7 rounded-xl border border-slate-200 bg-white p-8 lg:p-10 shadow-sm" data-motion="reveal">
+            <h2 class="font-display text-2xl font-bold text-[#0B2342]">Corporate Inquiry Form</h2>
+            <p class="mt-2 text-sm text-slate-600">All required fields are validated prior to transmission.</p>
+
+            <form id="contact-form" novalidate class="mt-7 space-y-5">
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="c-name" class="block text-xs font-semibold text-[#0B2342]">Full Name *</label>
+                  <input id="c-name" name="fullName" type="text" required
+                    class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm" />
+                  <p data-error-for="fullName" class="mt-1 hidden text-xs text-red-600"></p>
+                </div>
+                <div>
+                  <label for="c-company" class="block text-xs font-semibold text-[#0B2342]">Company Name *</label>
+                  <input id="c-company" name="companyName" type="text" required
+                    class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm" />
+                  <p data-error-for="companyName" class="mt-1 hidden text-xs text-red-600"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="c-email" class="block text-xs font-semibold text-[#0B2342]">Business Email *</label>
+                  <input id="c-email" name="email" type="email" required
+                    class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm" />
+                  <p data-error-for="email" class="mt-1 hidden text-xs text-red-600"></p>
+                </div>
+                <div>
+                  <label for="c-phone" class="block text-xs font-semibold text-[#0B2342]">Phone Number *</label>
+                  <input id="c-phone" name="phone" type="tel" required
+                    class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm" />
+                  <p data-error-for="phone" class="mt-1 hidden text-xs text-red-600"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="c-country" class="block text-xs font-semibold text-[#0B2342]">Country *</label>
+                  <input id="c-country" name="country" type="text" required placeholder="Indonesia"
+                    class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm" />
+                  <p data-error-for="country" class="mt-1 hidden text-xs text-red-600"></p>
+                </div>
+                <div>
+                  <label for="c-category" class="block text-xs font-semibold text-[#0B2342]">Inquiry Category *</label>
+                  <select id="c-category" name="category" required
+                    class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm">
+                    <option value="">Select category...</option>
+                    <option value="General Business Inquiry">General Business Inquiry</option>
+                    <option value="Investment & Partnership">Investment &amp; Partnership</option>
+                    <option value="Supplier Partnership">Supplier Partnership</option>
+                    <option value="Corporate Information">Corporate Information</option>
+                    <option value="Media & Press">Media &amp; Press</option>
+                    <option value="Careers">Careers</option>
+                  </select>
+                  <p data-error-for="category" class="mt-1 hidden text-xs text-red-600"></p>
+                </div>
+              </div>
+
+              <div>
+                <label for="c-subject" class="block text-xs font-semibold text-[#0B2342]">Subject *</label>
+                <input id="c-subject" name="subject" type="text" required
+                  class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm" />
+                <p data-error-for="subject" class="mt-1 hidden text-xs text-red-600"></p>
+              </div>
+
+              <div>
+                <label for="c-message" class="block text-xs font-semibold text-[#0B2342]">Message *</label>
+                <textarea id="c-message" name="message" rows="5" required
+                  class="mt-1.5 w-full rounded border border-slate-300 bg-white px-3.5 py-2.5 text-sm"></textarea>
+                <p data-error-for="message" class="mt-1 hidden text-xs text-red-600"></p>
+              </div>
+
+              <div id="contact-status" class="hidden rounded-lg border p-4"></div>
+
+              <button type="submit"
+                class="w-full rounded bg-[#155AA8] py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#0B2342] cursor-pointer">
+                Send Business Inquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { SUBSIDIARIES } from './js/data.js';
+    import { initLayout } from './js/layout.js';
+    import { initMotion } from './js/motion-engine.js';
+    import { initInquiryForm } from './js/forms.js';
+
+    initLayout({ activePage: 'contact', heroMode: false });
+
+    document.getElementById('contact-subsidiary-links').innerHTML = SUBSIDIARIES.map(
+      (s) => `
+      <li class="flex items-center justify-between gap-2 border-b border-slate-100 pb-2.5 last:border-b-0 last:pb-0">
+        <div>
+          <p class="font-bold text-[#0B2342] text-xs">${s.name}</p>
+          <p class="text-[11px] text-slate-500">${s.industry.en}</p>
+        </div>
+        <a href="${s.url}" target="_blank" rel="noopener noreferrer"
+          class="shrink-0 rounded border border-slate-200 px-3 py-1.5 text-[11px] font-semibold text-[#155AA8] hover:border-[#155AA8] hover:bg-[#F3F5F8]">
+          Visit ↗
+        </a>
+      </li>
+    `
+    ).join('');
+
+    initMotion();
+    initInquiryForm('contact-form', 'contact-status');
+  </script>
+</body>
+</html>

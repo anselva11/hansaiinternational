@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corporate Responsibility | HANSAI INTERNATIONAL GROUP</title>
+  <meta name="description" content="Responsible Business. Sustainable Development. Learn about HANSAI INTERNATIONAL GROUP's approach to safety, environmental awareness, and community partnerships." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-white text-[#080B10]">
+  <div id="header-mount"></div>
+
+  <main class="pt-20">
+    <!-- Hero Banner -->
+    <section class="relative overflow-hidden bg-[#0B2342] py-20 lg:py-28 text-white">
+      <div class="absolute inset-0">
+        <img src="assets/images/responsibility-safety.webp" alt="Marine engineers inspecting port infrastructure at sunrise" class="h-full w-full object-cover opacity-35" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#080B10]/95 via-[#0B2342]/80 to-[#0B2342]/60"></div>
+      </div>
+      <div class="container-corporate relative z-10 max-w-4xl" data-motion="hero">
+        <p data-hero-item class="text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]" data-i18n="responsibility.kicker">CORPORATE RESPONSIBILITY &amp; SUSTAINABILITY</p>
+        <h1 data-hero-item class="mt-4 font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl" data-i18n="responsibility.title">
+          Responsible Business. Sustainable Development.
+        </h1>
+        <p data-hero-item class="mt-6 text-base leading-relaxed text-slate-200 sm:text-lg max-w-3xl" data-i18n="responsibility.lead">
+          HANSAI INTERNATIONAL GROUP recognizes the importance of responsible business practices, workplace safety, environmental awareness, and long-term stakeholder relationships.
+        </p>
+      </div>
+    </section>
+
+    <!-- Three Editorial Pillars -->
+    <section class="py-20 bg-white">
+      <div class="container-corporate space-y-16">
+        <!-- Pillar 1 -->
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center border-b border-slate-200 pb-16" data-motion="reveal">
+          <div class="lg:col-span-6 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#155AA8]">01 · Operational Integrity</span>
+            <h2 class="font-display text-3xl font-bold text-[#0B2342]">Health, Safety &amp; Operational Standards</h2>
+            <p class="text-base leading-relaxed text-slate-600">
+              Industrial activities across maritime transportation, shipyard fabrication, marine engineering, commodity handling, and heavy trucking require disciplined operational procedures and continuous attention to workplace safety.
+            </p>
+            <p class="text-sm leading-relaxed text-slate-600">
+              Each operating entity is encouraged to maintain clear safety protocols, equipment inspection discipline, and workforce training appropriate to its specific industrial environment.
+            </p>
+          </div>
+          <div class="lg:col-span-6 overflow-hidden rounded-xl bg-[#0B2342]">
+            <img src="assets/images/marine-engineering.webp" alt="Precision marine engineering facility" class="aspect-[16/10] w-full object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center border-b border-slate-200 pb-16" data-motion="reveal">
+          <div class="lg:col-span-6 lg:order-2 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#155AA8]">02 · Stewardship</span>
+            <h2 class="font-display text-3xl font-bold text-[#0B2342]">Environmental Responsibility</h2>
+            <p class="text-base leading-relaxed text-slate-600">
+              Operating across marine and natural resource-adjacent industries carries a responsibility to respect coastal ecosystems, port environments, and applicable regulatory frameworks.
+            </p>
+            <p class="text-sm leading-relaxed text-slate-600">
+              HANSAI INTERNATIONAL GROUP emphasizes environmental awareness, compliant cargo and fuel handling practices, and measured resource stewardship across its portfolio.
+            </p>
+          </div>
+          <div class="lg:col-span-6 lg:order-1 overflow-hidden rounded-xl bg-[#0B2342]">
+            <img src="assets/images/ocean-industries.webp" alt="Modern commercial shipyard and maritime facility" class="aspect-[16/10] w-full object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center" data-motion="reveal">
+          <div class="lg:col-span-6 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#155AA8]">03 · Long-Term Value</span>
+            <h2 class="font-display text-3xl font-bold text-[#0B2342]">Community &amp; Business Partnerships</h2>
+            <p class="text-base leading-relaxed text-slate-600">
+              Sustainable enterprise growth depends on respectful collaboration with local communities, regional industrial estates, institutional partners, and qualified suppliers.
+            </p>
+            <p class="text-sm leading-relaxed text-slate-600">
+              We prioritize transparent commercial conduct and long-term partnership development that supports Indonesia’s broader industrial and maritime ecosystem.
+            </p>
+          </div>
+          <div class="lg:col-span-6 overflow-hidden rounded-xl bg-[#0B2342]">
+            <img src="assets/images/logistics-trucking.webp" alt="Industrial logistics distribution terminal" class="aspect-[16/10] w-full object-cover" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initLayout } from './js/layout.js';
+    import { initMotion } from './js/motion-engine.js';
+    initLayout({ activePage: 'responsibility', heroMode: false });
+    initMotion();
+  </script>
+</body>
+</html>
